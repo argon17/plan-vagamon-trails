@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110F">
+<title>Vagamon Trails</title>
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="app-header">
+  <div class="brand">
+    <span class="logo">🏔️</span>
+    <div>
+      <h1>Vagamon Off-Road Expedition</h1>
+      <p class="sub">24–29 Jun 2026 · 🚂 Train + 🏍️ Dirt bikes · Monkey Tribe base</p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="itinerary" class="active">🗓️ Itinerary</button>
+  <button data-tab="packing">🎒 Packing</button>
+  <button data-tab="todo">✅ To-do</button>
+</nav>
+
+<main id="app">
+  <section id="itinerary" class="panel active">
+    <div class="card card-map">
+      <h2>🗺️ Route map</h2>
+      <div id="leaflet"></div>
+      <div class="map-legend" id="legend"></div>
+    </div>
+    <div id="days"></div>
+  </section>
+  <section id="packing" class="panel"></section>
+  <section id="todo" class="panel"></section>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/map.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
